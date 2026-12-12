@@ -1,53 +1,51 @@
-## Hi there 👋, I am Smit Bhanvadia
+## Hi there 👋, I'm Smit Bhanvadia
 
-### Android & Flutter Developer | Code Explorer | Pixel Perfectionist
+### Senior Android & Flutter Engineer | Mobile System Architecture & Performance
 
-🚀 Transforming caffeine into code! Passionate about crafting elegant solutions to complex problems, I'm on a mission to build apps that make a difference. With a keen eye for design and a heart for innovation, I thrive on turning ideas into reality.
+Architecting resilient, offline-first mobile applications with **7+ years of Native Android** and **2+ years of Flutter** experience. Focused on scalable multi-module codebases, Jetpack Compose, reactive concurrency, and end-to-end distributed mobile systems.
 
-### 💻 Tech Stack
-- Android: Java, Kotlin
-- Flutter: Dart
-- UI/UX: Material Design, Flutter Widgets
-- Version Control: Git & GitHub
-- Database: SQLite, Firebase
-- Tools: Android Studio, VS Code
+---
 
-### 🌟 What I'm Up To
-- Currently diving deep into the world of Flutter, creating delightful cross-platform experiences.
-- Crafting pixel-perfect UIs that not only look good but also feel intuitive and user-friendly.
-- Contributing to open-source projects that ignite my curiosity and challenge my skills.
+### 🏗️ Engineering Focus & Current Work
+- 📱 **Shipping Full-Stack Mobile Products:** Built and published [**WishVault**](https://play.google.com/store/apps/details?id=com.sbdev.project.wishvault) on Google Play — an offline-first wishlist and price-drop tracker powered by **Jetpack Compose, Room, WorkManager**, and a distributed **Ktor + PostgreSQL** backend.
+- 🧩 **Scalable Architecture:** Designing multi-module Android & Flutter systems using **Clean Architecture, MVVM/MVI**, and strict unidirectional data flow.
+- ⚡ **App Vitals & Optimization:** Reducing cold-start latency, memory footprints, and APK/AAB sizes through Compose stability tuning, R8 shrinking, and background sync optimization.
+- 🛠️ **Open-Source & Developer Tooling:** Maintaining lightweight Android UI libraries and building AI-assisted PR review workflows enforcing SOLID, Clean Architecture, and test coverage.
 
-### 🚀 My Motto
-"Ship it before it's perfect, and make it perfect after shipping." - Code with passion, iterate with purpose.
+---
 
-<!--
-### 📈 GitHub Stats
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sb-android-dev&show_icons=true&hide=prs&theme=radical)](https://github.com/sb-android-dev)
--->
+### 💻 Core Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Kotlin, Java, Dart, SQL |
+| **Native Android** | Jetpack Compose, Coroutines, StateFlow / SharedFlow, MVVM, Clean Architecture, Hilt / Dagger, Room, DataStore, Navigation, Paging 3, WorkManager |
+| **Cross-Platform** | Flutter SDK, BLoC / Cubit, Riverpod, Dart Isolates, Platform Channels (`MethodChannel`), Impeller Profiling |
+| **Backend & Cloud** | Ktor, REST APIs, WebSockets, PostgreSQL (Exposed, Flyway), Firebase (Auth, Firestore, FCM) |
+| **Quality & DevOps** | JUnit5, MockK, Turbine, LeakCanary, Perfetto, R8 / ProGuard, Gradle Convention Plugins, GitHub Actions CI/CD |
+
+---
+
+### 📦 Featured Projects & Open-Source Libraries
+
+- **[WishVault](https://play.google.com/store/apps/details?id=com.sbdev.project.wishvault)** *(Production App — Google Play)*  
+  Offline-first price-tracking Android application featuring delta synchronization, client-side metadata extraction, background price checks via `WorkManager`, push notifications via FCM, and a Kotlin/Ktor backend.
+- **[RichLinkPreview](https://github.com/sb-android-dev)** *(Open-Source Library)*  
+  Lightweight Android library for asynchronous Open Graph metadata parsing and rich URL preview rendering.
+- **[StoryProgressViews](https://github.com/sb-android-dev)** *(Open-Source Library)*  
+  Customizable segmented progress indicator component for story-driven mobile UIs.
+
+---
+
+### 📈 GitHub Activity
+
+![Smit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sb-android-dev&show_icons=true&hide_border=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sb-android-dev&layout=compact&hide_border=true&theme=tokyonight)
+
+---
 
 ### 📫 Let's Connect
-- 💼 [LinkedIn](https://in.linkedin.com/in/smit-bhanvadia)
-- 📚 [Stackoverflow](https://stackoverflow.com/users/8752580/smit-bhanvadia)
 
-### 🌈 Fun Fact
-I believe in the magical power of `git commit -m "Initial Commit"`.
-
-### 🎯 Goals
-To create apps that not only solve problems but also bring smiles. Let's collaborate and build something awesome together!
-
-Happy Coding! 🚀
-
-<!--
-**sb-android-dev/sb-android-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 **LinkedIn:** [linkedin.com/in/smit-bhanvadia](https://in.linkedin.com/in/smit-bhanvadia)
+- 📱 **Google Play:** [WishVault on Play Store](https://play.google.com/store/apps/details?id=com.sbdev.project.wishvault)
+- 📚 **Stack Overflow:** [stackoverflow.com/users/8752580/smit-bhanvadia](https://stackoverflow.com/users/8752580/smit-bhanvadia)
